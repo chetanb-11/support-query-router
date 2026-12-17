@@ -1,0 +1,22 @@
+[project]
+name = "support-query-router"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Chetan", email = "chetan87706@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+support-query-router = "support_query_router:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
