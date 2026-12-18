@@ -8,7 +8,7 @@ from sklearn.pipeline import make_pipeline
 train = pd.read_csv("train_small.csv")
 test = pd.read_csv("test_small.csv")
 
-model = make_pipeline(TfidfVectorizer(), LogisticRegression(max_iter=1000))
+model = make_pipeline(TfidfVectorizer(), LogisticRegression(max_iter=1000), memory=None)
 model.fit(train["text"], train["category"])
 
 test["predicted"] = model.predict(test["text"])
